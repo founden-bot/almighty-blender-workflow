@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "almighty-3d": {
+      "type": "http",
+      "url": "https://almighty.you/api/mcp"
+    }
+  }
+}
