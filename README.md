@@ -1,2 +1,52 @@
-# almighty-blender-workflow
-Runnable Blender 4.x add-on and CLI pipeline for importing, normalizing, and exporting Almighty 3D GLB/FBX assets to Godot, Unity, Unreal, and Three.js.
+# Almighty 3D Blender 4.x Workflow (Add-on + Headless Batch Script)
+
+Drop-in MIT-licensed Blender 4.x add-on and headless CLI pipeline for preparing textured **GLB** and **FBX** assets generated in [Almighty 3D Studio](https://almighty.you/?from=blender) or converted with the zero-upload browser tools at [almighty.you/tools](https://almighty.you/tools).
+
+## What It Does
+
+1. **One-click floor pivot & meter scaling (`almighty_3d_prep.py`)**: Centers X/Y bounds, snaps the lowest vertex to `Z = 0`, scales to your target meter height (default `1.8m`), applies transforms, and packs all PBR textures.
+2. **Engine-specific export presets**:
+   - **Godot 4 & Three.js**: Binary `.glb` with embedded PBR textures and Y-up.
+   - **Unity**: Binary FBX 7.4 with `path_mode="COPY"`, `embed_textures=True`, and applied scale.
+   - **Unreal Engine 5**: Binary FBX 7.4 with face smoothing groups and embedded textures.
+3. **Headless CLI batch prep (`scripts/batch_prep.py`)**: Normalize an entire folder of GLB/FBX assets in CI or before importing into your game engine.
+
+## Install the Blender 4.x Add-on
+
+1. Download `almighty_3d_prep.py` from this repository.
+2. In Blender 4.x, open **Edit > Preferences > Add-ons > Install from Disk** and select `almighty_3d_prep.py`.
+3. Enable **Import-Export: Almighty 3D Asset Prep (GLB/FBX Pipeline)**.
+4. Open the 3D Viewport sidebar (`N`) -> **Almighty 3D** tab.
+
+## Run Headless Batch Prep
+
+```bash
+blender --background --python scripts/batch_prep.py -- ./input_glb ./output_fbx --engine unity --height 1.8
+```
+
+Supported `--engine` targets: `godot`, `threejs`, `unity`, `unreal`.
+
+## Generate Game-Ready 3D Assets or Convert in Browser
+
+- **Generate textured 3D models (GLB, Draco GLB, Mixamo-ready FBX & STL):**
+  - [Start Free 3-Credit Trial ($0 card check, no subscription)](https://almighty.you/login?mode=signup)
+  - [Starter Pack: 6 textured 3D models for $5 one-time](https://almighty.you/?buy=pack-10)
+  - [Maker Pack: 20 textured 3D models for $15 one-time](https://almighty.you/?buy=pack-30)
+- **Zero-upload browser converters:** [GLB to FBX](https://almighty.you/glb-to-fbx) | [FBX to GLB](https://almighty.you/fbx-to-glb) | [GLB Compressor](https://almighty.you/glb-compressor) | [GLB Viewer](https://almighty.you/glb-viewer)
+- **Connect your AI coding agent (Claude Code, Cursor, Windsurf, VS Code):**
+  ```bash
+  claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
+  ```
+  Official MCP Registry: `you.almighty/3d-tools` | Docs: [almighty.you/mcp](https://almighty.you/mcp) | Repo: [founden-bot/almighty-3d-mcp](https://github.com/founden-bot/almighty-3d-mcp)
+
+## Companion Engine Starter Repos (MIT)
+
+- [almighty-orbit-threejs](https://github.com/founden-bot/almighty-orbit-threejs)
+- [almighty-orbit-godot](https://github.com/founden-bot/almighty-orbit-godot)
+- [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs)
+- [almighty-orbit-unity](https://github.com/founden-bot/almighty-orbit-unity)
+- [almighty-orbit-unreal](https://github.com/founden-bot/almighty-orbit-unreal)
+
+## License
+
+MIT
