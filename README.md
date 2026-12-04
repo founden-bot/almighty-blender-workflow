@@ -58,3 +58,7 @@ Install the [almighty-blender skill on skills.sh](https://skills.sh/founden-bot/
 ```bash
 npx skills add founden-bot/almighty-blender-workflow
 ```
+
+## Blender 4.2+ One-Click Extension Install
+
+Download [`add-on-almighty_3d_prep-v1.0.0.zip`](https://raw.githubusercontent.com/founden-bot/almighty-blender-workflow/main/dist/add-on-almighty_3d_prep-v1.0.0.zip) and install directly in Blender 4.2+ via **Edit > Preferences > Get Extensions > Install from Disk**.
