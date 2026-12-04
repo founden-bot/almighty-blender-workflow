@@ -50,3 +50,11 @@ Supported `--engine` targets: `godot`, `threejs`, `unity`, `unreal`.
 ## License
 
 MIT
+
+## Install as an AI Coding Agent Skill
+
+Install the [almighty-blender skill on skills.sh](https://skills.sh/founden-bot/almighty-blender-workflow/almighty-blender) for Claude Code, Cursor, Codex, or Windsurf:
+
+```bash
+npx skills add founden-bot/almighty-blender-workflow
+```
