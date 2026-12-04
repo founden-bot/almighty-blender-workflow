@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "almighty_3d_prep"
+version = "1.0.0"
+name = "Almighty 3D Asset Prep"
+tagline = "Normalize GLB/FBX scale, floor pivot, PBR textures for Godot, Unity, UE5, and three.js"
+maintainer = "Almighty 3D <hello@almighty.you>"
+type = "add-on"
+blender_version_min = "4.2.0"
+website = "https://almighty.you/guides/import-glb-fbx-blender"
+tags = ["Import-Export", "Mesh", "Pipeline"]
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+copyright = [
+  "2026 O-mega Enterprise, Inc.",
+]
+
+[permissions]
+files = "Import and export local GLB and FBX 3D model files."
