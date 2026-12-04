@@ -1,6 +1,6 @@
 # Almighty 3D Blender 4.x Workflow (Add-on + Headless Batch Script)
 
-Drop-in MIT-licensed Blender 4.x add-on and headless CLI pipeline for preparing textured **GLB** and **FBX** assets generated in [Almighty 3D Studio](https://almighty.you/?from=blender) or converted with the zero-upload browser tools at [almighty.you/tools](https://almighty.you/tools).
+Drop-in MIT-licensed Blender 4.x add-on and headless CLI pipeline for preparing textured **GLB** and **FBX** assets generated in [Almighty 3D Studio](https://almighty.you/?from=blender) or converted with the zero-upload browser tools at [almighty.you/tools](https://almighty.you/tools?utm_source=github-blender&utm_medium=readme).
 
 ## What It Does
 
