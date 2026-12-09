@@ -77,3 +77,8 @@ All tools below run 100% client-side in your browser with no account and no serv
 - [PBR Texture Previewer](https://almighty.you/pbr-texture-previewer) - Inspect Albedo, Normal, Roughness, Metallic, and AO maps on real-time 3D primitives.
 - [Normal Map Generator](https://almighty.you/normal-map-generator) & [Seamless Texture Generator](https://almighty.you/seamless-texture-generator) - Create Sobel/Scharr tangent-space normal maps and tileable textures locally.
 - [FBX Texture Embedder](https://almighty.you/fbx-embed-textures) & [GLB Draco Compressor](https://almighty.you/glb-compressor) - Pack loose textures inside binary FBX 7.4 or shrink GLBs by 60 to 90 percent for web and mobile.
+
+## Workflow Comparisons
+- [Browser Blender Alternative: Convert .blend/FBX/GLB/STL Without Installing Blender](https://almighty.you/blender-alternative)
+- [Fusion 360 Alternative for 3D Printing: Free Browser Parametric STL & STEP Tools](https://almighty.you/fusion-360-alternative)
+- [Tinkercad Alternative: Organic AI 3D Models & Parametric STL Generators](https://almighty.you/tinkercad-alternative)
