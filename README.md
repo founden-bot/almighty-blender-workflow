@@ -103,3 +103,11 @@ Generate or upgrade meshes directly for Blender 3.6 - 5.x with **preview-before-
 - **Auto-rig quadrupeds, creatures, or arms-down characters (free check, $2 Look-First):** [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow)
 - **Rigged 65-bone animated game character from concept art ($5, GLB + FBX + `.blend`):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow)
 - **Repeat-maker credit packs:** [$5 for 6 models / $15 for 20 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow#packs).
+
+
+## Q1 2027 Commercial 3D Pipelines & Asset Packs
+
+- **Commercial 3D Asset Packs & CC0 Samples:** https://almighty.you/3d-asset-packs?utm_source=github&utm_medium=repo&utm_campaign=blender_workflow
+- **ArchViz (IFC / Rhino 3DM / STEP to Web GLB & Apple USDZ):** https://almighty.you/archviz-3d-models?utm_source=github&utm_medium=repo&utm_campaign=blender_workflow
+- **Studio Pro Plans ($29-$249/mo with credit rollover & Stripe Tax/VAT invoices):** https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=blender_workflow
+- **Live Marketplace Packs:** [itch.io Toolkit Pack](https://almighty3d.itch.io/almighty-blender-40-50-glb-mixamo-prep-add-on-rigged-character-pack-mit-cc0) | [3DExport $5 Commercial Pack](https://3dexport.com/3d-model-almighty-rigged-orc-cook-character-pbr-game-props-blender-glb-mixamo-prep-toolkit-707411)
