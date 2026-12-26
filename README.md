@@ -111,3 +111,11 @@ Generate or upgrade meshes directly for Blender 3.6 - 5.x with **preview-before-
 - **ArchViz (IFC / Rhino 3DM / STEP to Web GLB & Apple USDZ):** https://almighty.you/archviz-3d-models?utm_source=github&utm_medium=repo&utm_campaign=blender_workflow
 - **Studio Pro Plans ($29-$249/mo with credit rollover & Stripe Tax/VAT invoices):** https://almighty.you/studios?utm_source=github&utm_medium=repo&utm_campaign=blender_workflow
 - **Live Marketplace Packs:** [itch.io Toolkit Pack](https://almighty3d.itch.io/almighty-blender-40-50-glb-mixamo-prep-add-on-rigged-character-pack-mit-cc0) | [3DExport $5 Commercial Pack](https://3dexport.com/3d-model-almighty-rigged-orc-cook-character-pbr-game-props-blender-glb-mixamo-prep-toolkit-707411)
+
+
+## Gaussian Splat (`.spz`, `.ply`, `.splat`) & STEP CAD Utilities
+
+- `splat/inspect.mjs`: Zero-dependency Node.js inspector for Niantic Scaniverse `.spz`, INRIA/SuperSplat `.ply`, and `.splat` files.
+- `splat/blender_clean_splat_mesh.py`: Blender 4.2+ vertex-weld, normal-recalculation, and decimation script for converted splat meshes.
+- Free zero-upload browser converters: [Gaussian Splat to Mesh](https://almighty.you/gaussian-splat-to-mesh) · [STEP to GLB](https://almighty.you/step-to-glb) · [Blend Viewer](https://almighty.you/blend-viewer)
+- Commercial pipelines & Studio Pro ($29-$249/mo): [Gaussian Splat Pipeline](https://almighty.you/gaussian-splat-pipeline) · [CAD to Web 3D](https://almighty.you/cad-to-web-3d) · [For Studios](https://almighty.you/studios#studio-plans)
