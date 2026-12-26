@@ -119,3 +119,11 @@ Generate or upgrade meshes directly for Blender 3.6 - 5.x with **preview-before-
 - `splat/blender_clean_splat_mesh.py`: Blender 4.2+ vertex-weld, normal-recalculation, and decimation script for converted splat meshes.
 - Free zero-upload browser converters: [Gaussian Splat to Mesh](https://almighty.you/gaussian-splat-to-mesh) · [STEP to GLB](https://almighty.you/step-to-glb) · [Blend Viewer](https://almighty.you/blend-viewer)
 - Commercial pipelines & Studio Pro ($29-$249/mo): [Gaussian Splat Pipeline](https://almighty.you/gaussian-splat-pipeline) · [CAD to Web 3D](https://almighty.you/cad-to-web-3d) · [For Studios](https://almighty.you/studios#studio-plans)
+
+## Character Reference, 3D Chibi & Craft Pattern Makers (Preview First, $5)
+
+Need orthographic reference sheets or craft-ready patterns alongside your Blender pipeline?
+
+- [Character Turnaround Sheet (Front, Side, Back) + Rigged 3D](https://almighty.you/character-turnaround-sheet) ([日本語](https://almighty.you/ja/character-turnaround-sheet) | [한국어](https://almighty.you/ko/character-turnaround-sheet) | [繁體中文](https://almighty.you/zh-tw/character-turnaround-sheet))
+- [3D Chibi Maker](https://almighty.you/chibi-maker) (rigged, blinking & lip-sync ready VRM / FBX / GLB)
+- [Plush Sewing Pattern Maker](https://almighty.you/plush-pattern-maker) (open-source ARAP unfolder: [founden-bot/mesh-to-plush-pattern](https://github.com/founden-bot/mesh-to-plush-pattern))
