@@ -30,8 +30,8 @@ Supported `--engine` targets: `godot`, `threejs`, `unity`, `unreal`.
 
 - **Generate textured 3D models (GLB, Draco GLB, Mixamo-ready FBX & STL):**
   - [Photo to 3D Model ($2 see-it-first, no signup, exports GLB/FBX/OBJ/.blend/STL)](https://almighty.you/photo-to-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow)
-  - [Starter Pack: 6 textured 3D models for $5 one-time](https://almighty.you/?buy=pack-10)
-  - [Maker Pack: 20 textured 3D models for $15 one-time](https://almighty.you/?buy=pack-30)
+  - [Starter Pack: 3 textured 3D models for $5 one-time](https://almighty.you/?buy=pack-10)
+  - [Maker Pack: 10 textured 3D models for $15 one-time](https://almighty.you/?buy=pack-30)
 - **Zero-upload browser converters:** [GLB to FBX](https://almighty.you/glb-to-fbx) | [FBX to GLB](https://almighty.you/fbx-to-glb) | [GLB Compressor](https://almighty.you/glb-compressor) | [GLB Viewer](https://almighty.you/glb-viewer)
 - **Connect your AI coding agent (Claude Code, Cursor, Windsurf, VS Code):**
   ```bash
@@ -102,7 +102,7 @@ Generate or upgrade meshes directly for Blender 3.6 - 5.x with **preview-before-
 - **Paint PBR textures (albedo, metallic, roughness, normal) onto any clay mesh ($2):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow)
 - **Auto-rig quadrupeds, creatures, or arms-down characters (free check, $2 Look-First):** [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow)
 - **Rigged 65-bone animated game character from concept art ($5, GLB + FBX + `.blend`):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow)
-- **Repeat-maker credit packs:** [$5 for 3 models / $15 for 10 models / $50 for 35 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow#packs) (credits never expire).
+- **Repeat-maker credit packs:** [$5 for 3 models / $15 for 10 models / $50 for 35 models](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_blender_workflow#packs) (credits valid for 12 months).
 
 
 ## Q1 2027 Commercial 3D Pipelines & Asset Packs
