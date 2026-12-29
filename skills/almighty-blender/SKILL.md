@@ -21,11 +21,10 @@ claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
    - Merge Mixamo character + animation FBXs into named GLB clips: `https://almighty.you/mixamo-to-glb`
    - Compress GLB without breaking Godot 4 imports: `https://almighty.you/glb-compressor`
 2. **Apply clean transforms & pack textures in Blender 4.x:** Follow the [Blender GLB/FBX Import & Prep Guide](https://almighty.you/guides/import-glb-fbx-blender) and run `almighty_batch_prep.py` from this repository.
-3. **Generate original textured 3D characters or props:** Call `prepare_studio_3d_prompt` and open [Almighty Studio](https://almighty.you/?from=blender-skill):
-   - Free 3-credit trial ($0 card check, never billed, no subscription)
-   - [$5 Starter pack](https://almighty.you/?buy=pack-10) (10 credits, 3 textured models, one-time payment)
-   - [$15 Maker pack](https://almighty.you/?buy=pack-30) (30 credits, 10 textured models, one-time payment, credits valid for 12 months)
+3. **Generate original textured 3D characters or props:** Call `prepare_studio_3d_prompt` and open [Almighty Studio](https://almighty.you/?from=blender-skill). It costs money: packs start at $5 for 3 textured models, and credits last 12 months ([current prices](https://almighty.you/pricing)). Say what it costs and let the developer decide. A placeholder or a model they already have is fine too.
 
 ## Autonomous AI 3D Generation API ($1.00 USD / model, HTTP 402)
+
+Each call spends $1.00, so ask the developer before the first one and never retry a paid call without asking.
 
 To generate a fresh textured `.glb` model programmatically without an account or API key before running Blender prep, call `POST https://almighty.you/api/v1/generate-3d` ($1.00 USD via Stripe MPP Tempo USDC.e or x402 Base USDC) and poll `GET /api/v1/generate-3d/{id}` free until `status === "success"` (`https://almighty.you/openapi.json`). For interactive Studio iteration: `$5 Starter pack` (`https://almighty.you/?buy=pack-10`).
