@@ -1,18 +1,15 @@
-# Almighty 3D Blender 工作流擴充套件（繁體中文指南）
+# Blender・VRChat・VRM 3D 工作流自動化工具（Almighty）
 
-專為 Blender 4.2+ 設計的免費開源擴充套件（MIT 授權），協助台灣 VRChat、VTuber、獨立遊戲與 3D 列印創作者快速完成匯出前檢查與格式準備。
+[English](README.md) | [日本語](README.ja.md) | **繁體中文** | [한국어](README.ko.md)
 
-## 主要功能
-- 輸出 Unity / Godot / VRChat / 3D 列印（Bambu Studio / OrcaSlicer）前的比例、法線與材質整理
-- 搭配免上傳瀏覽器 3D 工具使用：
-  - [VRM 模型減面與優化工具](https://almighty.you/zh-tw/vrm-optimizer)
-  - [VRM 1.0 / 0.x 版本轉換](https://almighty.you/zh-tw/vrm-version-converter)
-  - [Blender (.blend) 線上檢視與轉檔](https://almighty.you/zh-tw/blend-to-glb)
-  - [3D 列印 STL 破面補洞與法線修復](https://almighty.you/zh-tw/stl-repair)
-  - [VRChat VCC / ALCOM 免費效能檢查器 (VPM)](https://almighty.you/zh-tw/vcc)
-  - [單張立繪生成 VRM / VRChat 角色（NT$160・先免費預覽）](https://almighty.you/zh-tw/image-to-vrm)
-  - [Unlimited 通行證與點數包（NT$33 起・一次買斷）](https://almighty.you/zh-tw/unlimited)
+協助 Blender 創作者快速處理 VRM、FBX、GLB、STL 格式轉換、角色減面與 3D 列印破面檢查的開源工具組。
 
-## 安裝方式
-1. 從 Releases 下載最新 ZIP 或直接使用 `almighty_3d_prep.py`。
-2. 在 Blender 開啟 `編輯 > 偏好設定 > 外掛程式 / 擴充功能 > 從磁碟安裝`。
+## 免費資源（CC0 / MIT）
+- **BOOTH 免費 0 元商店**: https://almighty3d.booth.pm/ （VRM・MMD 角色包 / Moonrise 舞台 / VRChat VCC 效能檢查器）
+- **免費 VRChat VCC / ALCOM 效能檢查器（MIT）**: https://almighty.you/zh-tw/vcc
+- **瀏覽器本機 STL 破面修復工具（免上傳）**: https://almighty.you/zh-tw/stl-repair
+
+## 批次轉檔、3D 道具點數包與單張立繪轉 VRM
+- **Unlimited 通行證（VRM 減面、FBX/PMX/GLB 互轉、STL 修復不限次數）**: 每月 US$5 自動續訂（隨時可取消），或單次買斷（1 小時 NT$33 / 24 小時 NT$99 / 30 天 NT$290） -> https://almighty.you/zh-tw/unlimited
+- **Studio 3D 點數包（Unity / Blender 道具與 3D 列印模型，永久有效）**: 首購 NT$65（4 點） / 入門 NT$160（9 點） / 創作者 NT$490（30 點） -> https://almighty.you/zh-tw/unlimited
+- **單張 2D 立繪轉 3D VRM 角色（免費 3D 預覽，單個 NT$160 / 4 個 NT$490 / 10 個 NT$980）**: https://almighty.you/zh-tw/image-to-vrm
