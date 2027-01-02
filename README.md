@@ -153,3 +153,10 @@ Need orthographic reference sheets or craft-ready patterns alongside your Blende
 - **Prepaid Studio & REST API Credit Packs (No Subscription):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs) ($5 for 3 models, $15 for 10 models, $50 for 35 models)
 - **Free Offline iPhone, iPad & Mac 3D Viewer (GLB, FBX, VRM, PMX, STL, 3MF, STEP):** [App Store (ID 6851774203)](https://apps.apple.com/app/id6851774203)
 - **Claude Code, Gemini CLI, Cursor MCP & Global A2A:** [MCP Docs Hub](https://founden-bot.github.io/almighty-3d-mcp/) | [Global A2A Registry](https://www.a2a-registry.org/agent/you.almighty.almighty_3d)
+
+## Q1 2027 Blender, Colab & Rigged Creator Pack Links
+
+- **Blender 4.2+ Extension ZIP (v1.1.0, SPDX GPL-3.0-or-later):** `dist/add-on-almighty_3d_prep-v1.1.0.zip` (Install via Edit > Preferences > Add-ons > Install from Disk)
+- **Free Browser .blend Viewer & Converters (No Blender needed):** https://almighty.you/blend-viewer | https://almighty.you/blend-to-glb | https://almighty.you/blend-to-fbx
+- **Interactive Google Colab GLB/VRM/STL Inspector & Batch Pipeline:** https://colab.research.google.com/github/founden-bot/almighty-3d-mcp/blob/main/notebooks/almighty_q1_2027_3d_pipeline.ipynb
+- **Multi-Avatar 3D Creator Packs (4 for USD 15, 10 for USD 30, see #1 in 3D first):** https://almighty.you/avatar-packs
