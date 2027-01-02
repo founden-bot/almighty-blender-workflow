@@ -136,3 +136,7 @@ Need orthographic reference sheets or craft-ready patterns alongside your Blende
 - EN / JA / KO Live2D + VRM + VRChat + REST/MCP API 2027 benchmark: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/
 - Free CC0 Live2D Practice PSDs & Rigged VRM Avatars: https://almighty.you/free-live2d-psd and https://almighty.you/free-vrm-models
 - REST API Docs & Remote MCP Server: https://almighty.you/docs/api and https://almighty.you/mcp
+
+## 2027 Q1 3D-Printing STL & 3MF Validator (MIT)
+- Zero-dependency binary/ASCII STL & 3MF manifold, volume & build-plate checker (`scripts/check-stl-3mf.mjs`) + EN/DE/FR/JA benchmarks: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/
+- Direct watertight STL/3MF & tabletop miniature packs: https://almighty.you/tabletop-miniature-packs · https://almighty.you/ai-stl-generator · [iOS/macOS App](https://apps.apple.com/app/id6851774203)
