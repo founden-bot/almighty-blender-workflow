@@ -129,3 +129,10 @@ Need orthographic reference sheets or craft-ready patterns alongside your Blende
 - [Plush Sewing Pattern Maker](https://almighty.you/plush-pattern-maker) (open-source ARAP unfolder: [founden-bot/mesh-to-plush-pattern](https://github.com/founden-bot/mesh-to-plush-pattern))
 - [Free 3D Model to Papercraft Unfolder](https://almighty.you/3d-model-to-papercraft) (0% distortion PDF + Cricut SVG) & [Photo to Papercraft Maker ($5)](https://almighty.you/papercraft-maker)
 - [12-Expression Chat Sticker Pack Maker ($5)](https://almighty.you/sticker-pack-maker) (LINE 370x320, WhatsApp/Telegram 512px, Discord & A4 print)
+
+
+### Related Open-Source Validators & 2027 Creator Benchmarks (MIT / CC0)
+- Zero-dependency VRM 0.x/1.0, VRMA, GLB, MMD PMX & Live2D PSD (8BPS) binary validator CLIs: https://github.com/founden-bot/image-to-vrm-vrchat-mmd-guide
+- EN / JA / KO Live2D + VRM + VRChat + REST/MCP API 2027 benchmark: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/live2d-vrm-vtuber-2027/
+- Free CC0 Live2D Practice PSDs & Rigged VRM Avatars: https://almighty.you/free-live2d-psd and https://almighty.you/free-vrm-models
+- REST API Docs & Remote MCP Server: https://almighty.you/docs/api and https://almighty.you/mcp
