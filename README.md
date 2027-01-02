@@ -140,3 +140,9 @@ Need orthographic reference sheets or craft-ready patterns alongside your Blende
 ## 2027 Q1 3D-Printing STL & 3MF Validator (MIT)
 - Zero-dependency binary/ASCII STL & 3MF manifold, volume & build-plate checker (`scripts/check-stl-3mf.mjs`) + EN/DE/FR/JA benchmarks: https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/stl-3mf-3d-print-2027/
 - Direct watertight STL/3MF & tabletop miniature packs: https://almighty.you/tabletop-miniature-packs · https://almighty.you/ai-stl-generator · [iOS/macOS App](https://apps.apple.com/app/id6851774203)
+
+
+## 2027 Visual 2D-to-3D Demos, REST API & Remote MCP Workflows
+
+- Visual before-and-after demos (2D -> 65-bone rigged VRM/FBX/PMX & 2D -> watertight 32mm STL/3MF) plus runnable MIT Node.js & Python API quickstarts: [English](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/) · [日本語](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/ja/) · [繁體中文](https://founden-bot.github.io/image-to-vrm-vrchat-mmd-guide/api-workflows-2027/zh-tw/)
+- One-time 12-month Studio & API credit packs ($15 for 10 models / $50 for 35 models, no subscription): https://almighty.you/pricing#packs
